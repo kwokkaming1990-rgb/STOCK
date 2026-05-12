@@ -6,7 +6,6 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { PortfolioProvider } from "./contexts/PortfolioContext";
 import Home from "./pages/Home";
-import PortfolioSummary from "./components/PortfolioSummary";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
